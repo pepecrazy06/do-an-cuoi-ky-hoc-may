@@ -1,0 +1,8 @@
+.release-staging/
+HAM10000/images/
+HAM10000/HAM10000_metadata.csv
+HAM10000/nguon/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
