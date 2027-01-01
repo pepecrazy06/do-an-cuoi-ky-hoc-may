@@ -1,0 +1,35 @@
+# Dataset (lưu local)
+dataset/
+data/
+HAM10000/
+du_lieu/
+ket_qua/
+
+# Dữ liệu & model trung gian
+*.zip
+*.tar.gz
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.h5
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+TEMPLATE BÁO CÁO CUỐI KỲ.pdf
